@@ -1,54 +1,92 @@
-# dependencies
+# =========================
+# Dependencies
+# =========================
 node_modules
 
-# nextjs
+# pnpm
+.pnpm-store
+
+# =========================
+# Next.js
+# =========================
 .next
 out
 
-# production
+# Build outputs
+dist
 build
 
-# logs
-*.log
-npm-debug.log*
-pnpm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# env files
+# =========================
+# Environment Variables
+# =========================
 .env
 .env.local
-.env.production
 .env.development
+.env.production
+.env.test
+.env*.local
+
+# Sentry
 .env.sentry-build-plugin
 
-# vercel
-.vercel
+# Keep example env tracked
+!.env.example
 
-# turbo
-.turbo
+# =========================
+# Logs
+# =========================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
-# typescript
-*.tsbuildinfo
-next-env.d.ts
-
-# IDE
-.vscode
-.idea
-
-# macOS
-.DS_Store
-
-# docker
-docker-data
-
-# coverage
+# =========================
+# Testing
+# =========================
 coverage
-
-# playwright
 playwright-report
 test-results
 
-# misc
+# =========================
+# TypeScript
+# =========================
+*.tsbuildinfo
+
+# =========================
+# Vercel / Deployment
+# =========================
+.vercel
+
+# Turborepo
+.turbo
+
+# =========================
+# Docker
+# =========================
+docker-data
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode
+.idea
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Temporary Files
+# =========================
 tmp
 temp
+.cache
+
+# =========================
+# Agent skills
+# =========================
+.agents
+.gemini
